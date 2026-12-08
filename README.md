@@ -5,7 +5,7 @@ Journal: eLife (2025)
 
 Repository: https://github.com/animalmodel/Philipp_eLife_2025
 
-Data DOI: https://doi.org/10.5281/zenodo.18058525
+Data DOI: https://doi.org/10.5281/zenodo.18030926
 
 📝 Overview
 This repository contains the MATLAB analysis scripts used to generate the figures for the manuscript. The code analyzes EMG activity, muscle synergies, and kinematic behavior in non-human primates before and after tendon transfer surgery.
