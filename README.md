@@ -101,3 +101,13 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 
 
+
+
+## Changelog
+### ver.1.4 (December 2026)
+- Data/emg/emg_mat/emgData_Seseki_PreAll.mat and emgData_Seseki_PostAll.mat:
+  removed session columns that had no date (4 -> 3 and 47 -> 25 columns).
+  The removed columns were copies of Yachimun columns left over when the
+  files were created. All figure scripts loop over expDates and never read
+  them, so all figures are unchanged. The .xlsx copies and the synergy files
+  were not affected.
